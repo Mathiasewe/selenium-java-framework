@@ -27,18 +27,17 @@ The project relies on the following technologies and libraries (managed via Mave
 * **Utilities:** Apache POI (Excel), JavaFaker
 
 ## 📂 Project Structure
-
 ```text
 src
 ├── main
-│   └── java
-│       └── pl.seleniumdemo
-│           ├── pages       # Page Object Classes (Locators & Methods)
-│           └── utils       # Utilities (DriverFactory, ExcelReader, etc.)
+│   └── resources           # Empty
 ├── test
 │   ├── java
 │   │   └── pl.seleniumdemo
-│   │       └── tests       # Test Classes (Test logic & Assertions)
+│   │       ├── model       # Data Models (POJO classes like User)
+│   │       ├── pages       # Page Object Classes (Locators & Methods)
+│   │       ├── tests       # Test Classes (Test logic & Assertions)
+│   │       └── utils       # Utilities (DriverFactory, ExcelReader, etc.)
 │   └── resources
 │       ├── testData.xlsx   # Data for Data Driven Tests
 │       ├── config.properties
